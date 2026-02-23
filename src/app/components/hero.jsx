@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { Github, Linkedin, Mail, ArrowDown } from 'lucide-react';
 import profileImage from '../../assets/WhatsApp Image 2026-02-05 at 22.30.47.jpeg';
-import cv from '../../assets/CVSergioGarciaNuevo.pdf';
+import cv from '../../assets/CVSergioGarcia.pdf';
 // import constancia from '../../assets/Constancia.pdf';
 import { useTranslation } from 'react-i18next';
 
