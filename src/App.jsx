@@ -1,26 +1,34 @@
+import { useTranslation } from 'react-i18next';
 import Header from './app/components/header';
 import Hero from './app/components/hero';
-import About from './app/components/about';
 import Projects from './app/components/projects';
+import Experience from './app/components/experience';
+import Services from './app/components/services';
+import About from './app/components/about';
 import Skills from './app/components/skills';
-import Certificates from './app/components/certificates';
 import Contact from './app/components/contact';
 import Footer from './app/components/footer';
 
 function App() {
+  const { t } = useTranslation();
+
   return (
-    <div className="font-sans antialiased selection:bg-blue-500/30">
+    <>
+      <a href="#main" className="btn btn-primary sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-60">
+        {t('skip')}
+      </a>
       <Header />
-      <main>
+      <main id="main" tabIndex={-1} className="outline-none">
         <Hero />
-        <About />
         <Projects />
+        <Experience />
+        <Services />
+        <About />
         <Skills />
-        <Certificates />
         <Contact />
       </main>
       <Footer />
-    </div>
+    </>
   );
 }
 

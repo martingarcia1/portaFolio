@@ -1,27 +1,28 @@
 import { useTranslation } from 'react-i18next';
 
-const LanguageSwitcher = () => {
-    const { i18n } = useTranslation();
+const languages = [
+    { code: 'es', label: 'ES', name: 'Español' },
+    { code: 'en', label: 'EN', name: 'English' },
+];
 
-    const changeLanguage = (lng) => {
-        i18n.changeLanguage(lng);
-    };
+const LanguageSwitcher = () => {
+    const { t, i18n } = useTranslation();
 
     return (
-        <div className="flex gap-2">
-            <button
-                onClick={() => changeLanguage('es')}
-                className={`px-2 py-1 rounded text-sm font-medium transition-colors ${i18n.language.startsWith('es') ? 'bg-blue-500 text-white' : 'text-gray-400 hover:text-white'}`}
-            >
-                ES
-            </button>
-            <span className="text-gray-600">|</span>
-            <button
-                onClick={() => changeLanguage('en')}
-                className={`px-2 py-1 rounded text-sm font-medium transition-colors ${i18n.language.startsWith('en') ? 'bg-blue-500 text-white' : 'text-gray-400 hover:text-white'}`}
-            >
-                EN
-            </button>
+        <div role="group" aria-label={t('language')} className="flex gap-1">
+            {languages.map(({ code, label, name }) => (
+                <button
+                    key={code}
+                    type="button"
+                    lang={code}
+                    aria-label={name}
+                    aria-pressed={i18n.resolvedLanguage === code}
+                    onClick={() => i18n.changeLanguage(code)}
+                    className="cursor-pointer rounded-md px-2.5 py-1.5 text-sm font-semibold text-soft transition-colors hover:text-white aria-pressed:bg-blue-500/25 aria-pressed:text-white"
+                >
+                    {label}
+                </button>
+            ))}
         </div>
     );
 };

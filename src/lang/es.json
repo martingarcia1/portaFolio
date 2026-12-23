@@ -1,78 +1,156 @@
 {
-    "header": {
-        "hero": "Inicio",
-        "about": "Sobre Mí",
+    "skip": "Ir al contenido",
+    "language": "Idioma",
+    "nav": {
+        "label": "Principal",
+        "open": "Abrir menú",
+        "close": "Cerrar menú",
         "projects": "Proyectos",
-        "skills": "Habilidades",
-        "certificates": "Certificados",
+        "experience": "Experiencia",
+        "services": "Servicios",
+        "about": "Sobre mí",
         "contact": "Contacto"
     },
     "hero": {
-        "title": "Hola, soy Sergio Martín García",
-        "subtitle": "Desarrollador de",
-        "subtitle2": "Software",
-        "description": "Construyendo experiencias digitales modernas, escalables y visualmente impactantes. Especializado en React, Node.js y .NET, con experiencia en el desarrollo de aplicaciones de escritorio y web.",
-        "span": "Descargar CV",
-        "button": "Ver Proyectos"
-    },
-    "about": {
-        "title": "Sobre Mí",
-        "description": "Soy desarrollador de software con un fuerte interés en la tecnología, la resolución de problemas y la educación. Comencé mi formación en desarrollo de software en 2023 y me gradué en la UTN – FRT en 2025. Cuento con experiencia profesional trabajando en SAS, colaborando con clientes, pequeños emprendimientos y equipos multidisciplinarios para diseñar soluciones eficientes y prácticas. Valoro el trabajo en equipo, la comunicación clara y la adaptabilidad frente a nuevos desafíos. También tengo experiencia enseñando programación a estudiantes adultos (18+), incluyendo el trabajo con personas dentro del espectro autista. Esta experiencia fortaleció mi capacidad para explicar conceptos complejos de manera clara, aplicar estrategias de aprendizaje inclusivas y abordar cada proyecto con empatía, paciencia y atención a las necesidades individuales. Me motiva crear productos digitales funcionales y significativos, y continuar desarrollando tanto mis habilidades técnicas como interpersonales.",
-        "features": [
-            {
-                "title": "Código Limpio",
-                "description": "Arquitectura escalable y mantenible."
-            },
-            {
-                "title": "Innovación",
-                "description": "Soluciones modernas y eficientes."
-            },
-            {
-                "title": "Trabajo en Equipo",
-                "description": "Comunicación clara y colaboración."
-            }
-        ]
+        "greeting": "Hola, soy Sergio Martín García",
+        "title": "Desarrollador de <1>software</1>",
+        "description": "Hago sistemas web para negocios: stock, turnos, presupuestos y ventas. Trabajo con React, Node.js y .NET.",
+        "hire": "Busco un desarrollador",
+        "client": "Necesito un sistema",
+        "cv": "Descargar CV",
+        "photoAlt": "Retrato de Sergio Martín García"
     },
     "projects": {
         "title": "Proyectos",
-        "description": "Aquí puedes ver algunos de mis proyectos más destacados."
+        "description": "Sistemas y sitios que podés abrir y probar.",
+        "visit": "Ver sitio",
+        "code": "Código",
+        "imageAlt": "Pantalla de inicio de {{name}}",
+        "items": {
+            "chavan": {
+                "title": "Joyerías Marcelo Chavan",
+                "description": "Sitio y tienda online de una joyería tucumana fundada en 1957. Cada uno de sus tres locales tiene su propia vidriera de productos."
+            },
+            "chocolatuc": {
+                "title": "CHOCOLATUC",
+                "description": "Catálogo online de una casa de insumos de pastelería, con casi 500 productos. El cliente arma su pedido y lo confirma por WhatsApp."
+            },
+            "barberia": {
+                "title": "La Barbería",
+                "description": "Los clientes reservan turnos, compran en la tienda y canjean los puntos que suman."
+            },
+            "meras": {
+                "title": "Mera's",
+                "description": "Tienda de indumentaria donde cada cliente puede diseñar su prenda con un personalizador en 2D."
+            },
+            "avanzar": {
+                "title": "Avanzar Group",
+                "description": "Sitio institucional de la empresa."
+            },
+            "mgStore": {
+                "title": "MG Store",
+                "description": "Tienda online hecha sin frameworks."
+            },
+            "cotizaya": {
+                "title": "CotizaYa",
+                "description": "Simulador que convierte montos según la cotización del dólar."
+            }
+        }
+    },
+    "experience": {
+        "title": "Experiencia",
+        "description": "Trabajo en empresa, clientes propios y docencia.",
+        "jobs": {
+            "freelance": {
+                "period": "Ago 2023 – Actualidad",
+                "title": "Desarrollador freelance",
+                "description": "Sitios y sistemas a medida para una joyería, una casa de insumos de pastelería, una empresa de logística, una barbería y una carnicería, esta última con control de stock, presupuestos, ganancias y saldos."
+            },
+            "teaching": {
+                "period": "Mar 2025 – Actualidad",
+                "title": "Profesor particular",
+                "description": "Doy clases de matemática y programación adaptadas a cada estudiante, incluidos alumnos con TEA."
+            },
+            "avanzar": {
+                "period": "Jun 2025 – Oct 2025",
+                "title": "Desarrollador web, Avanzar Group",
+                "description": "Desarrollé módulos web para la gestión interna, con interfaces en React y herramientas estadísticas para apoyar la toma de decisiones."
+            }
+        }
+    },
+    "services": {
+        "title": "¿Tu negocio necesita un sistema?",
+        "description": "Contame cómo trabajás hoy y vemos qué conviene resolver primero.",
+        "button": "Contame tu idea",
+        "items": {
+            "stock": {
+                "title": "Stock y ventas",
+                "description": "Productos, presupuestos, ganancias y saldos en un solo lugar."
+            },
+            "bookings": {
+                "title": "Turnos y clientes",
+                "description": "Reservas online y puntos para quienes vuelven."
+            },
+            "stores": {
+                "title": "Tiendas y sitios web",
+                "description": "Una vidriera para mostrar tus productos y vender."
+            }
+        }
+    },
+    "about": {
+        "title": "Sobre mí",
+        "studies": "Estudié la Tecnicatura Universitaria en Programación en la UTN de Tucumán. Desde 2023 desarrollo sistemas para empresas y pequeños negocios.",
+        "teaching": "También enseño programación. Explicar un tema a personas muy distintas me enseñó a escuchar primero y a hablar claro, y trabajo igual con clientes y equipos."
     },
     "skills": {
-        "title": "Habilidades",
-        "description": "Estas son algunas de mis habilidades técnicas.",
-        "title2": "Habilidades Técnicas",
-        "title3": "Habilidades blandas",
-        "category": [
-            {
-                "title": "Lenguajes"
-            },
-            {
-                "title": "Frontend"
-            },
-            {
-                "title": "Backend"
-            },
-            {
-                "title": "Bases de Datos"
-            },
-            {
-                "title": "Librerías"
-            },
-            {
-                "title": " Herramientas & Otros"
-            }
-        ]
+        "title": "Herramientas",
+        "groups": {
+            "languages": "Lenguajes",
+            "frontend": "Frontend",
+            "backend": "Backend",
+            "data": "Datos y versiones"
+        }
     },
-    "certificates": {
-        "title": "Certificados",
-        "description": "Aquí puedes ver algunos de mis certificados."
+    "education": {
+        "title": "Formación",
+        "certificateAlt": "Certificado de {{title}} de CoderHouse",
+        "enlarge": "Ampliar el certificado de {{title}}",
+        "close": "Cerrar",
+        "items": {
+            "utn": {
+                "title": "Tecnicatura Universitaria en Programación",
+                "place": "UTN, Facultad Regional Tucumán",
+                "period": "2023 – 2025"
+            },
+            "react": {
+                "title": "React JS",
+                "place": "CoderHouse",
+                "period": "2025"
+            },
+            "javascript": {
+                "title": "JavaScript",
+                "place": "CoderHouse",
+                "period": "2025"
+            },
+            "csharp": {
+                "title": "C#",
+                "place": "Udemy",
+                "period": "2025"
+            }
+        }
     },
     "contact": {
-        "title": "Contacto",
-        "description": "Aquí puedes contactarme."
-    },
-    "footer": {
-        "title": "Realizado por Sergio Martín García",
-        "description": "Construido con React, Tailwind & Motion."
+        "title": "Hablemos",
+        "description": "Por un puesto en tu equipo o un sistema para tu negocio, escribime.",
+        "email": "Email",
+        "phone": "Teléfono",
+        "location": "Ubicación",
+        "locationValue": "San Miguel de Tucumán, Argentina. También trabajo remoto.",
+        "name": "Nombre",
+        "message": "Mensaje",
+        "send": "Enviar mensaje",
+        "sending": "Enviando…",
+        "success": "Listo, recibí tu mensaje. Te respondo por email.",
+        "error": "No se pudo enviar el mensaje. Probá de nuevo o escribime a {{email}}."
     }
 }

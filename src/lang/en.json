@@ -1,78 +1,156 @@
 {
-    "header": {
-        "hero": "Home",
-        "about": "About Me",
+    "skip": "Skip to content",
+    "language": "Language",
+    "nav": {
+        "label": "Main",
+        "open": "Open menu",
+        "close": "Close menu",
         "projects": "Projects",
-        "skills": "Skills",
-        "certificates": "Certificates",
+        "experience": "Experience",
+        "services": "Services",
+        "about": "About",
         "contact": "Contact"
     },
     "hero": {
-        "title": "Hi, I'm Sergio Martín García",
-        "subtitle": "Software",
-        "subtitle2": "Developer",
-        "description": "Passionate about creating innovative and efficient solutions, especialized in React, Node.js and .NET, with experience in the development of desktop and web applications.",
-        "span": "Download CV",
-        "button": "View Projects"
-    },
-    "about": {
-        "title": "About Me",
-        "description": "I am a software developer with a strong interest in technology, problem-solving, and education. I began my journey in software development in 2023 and graduated from UTN – FRT in 2025. I have professional experience working at SAS, collaborating with clients, small business owners, and multidisciplinary teams to design efficient and practical solutions. I value teamwork, clear communication, and adaptability when facing new challenges. I also have experience teaching programming to adult students (18+), including working with individuals on the autism spectrum. This background has strengthened my ability to explain complex concepts clearly, apply inclusive learning strategies, and approach each project with empathy, patience, and attention to individual needs. I am passionate about building functional, meaningful digital products and continuously improving both my technical and interpersonal skills.",
-        "features": [
-            {
-                "title": "Clean Code",
-                "description": "Scalable and maintainable architecture."
-            },
-            {
-                "title": "Innovation",
-                "description": "Modern and efficient solutions."
-            },
-            {
-                "title": "Teamwork",
-                "description": "Clear communication and collaboration."
-            }
-        ]
+        "greeting": "Hi, I'm Sergio Martín García",
+        "title": "<1>Software</1> developer",
+        "description": "I build web systems for businesses: inventory, bookings, quotes and sales. I work with React, Node.js and .NET.",
+        "hire": "I'm hiring a developer",
+        "client": "I need a system",
+        "cv": "Download CV (Spanish)",
+        "photoAlt": "Portrait of Sergio Martín García"
     },
     "projects": {
         "title": "Projects",
-        "description": "Here you can see some of my most outstanding projects."
+        "description": "Systems and websites you can open and try.",
+        "visit": "Visit site",
+        "code": "Code",
+        "imageAlt": "{{name}} home page",
+        "items": {
+            "chavan": {
+                "title": "Joyerías Marcelo Chavan",
+                "description": "Website and online store for a jeweler founded in Tucumán in 1957. Each of its three shops has its own product showcase."
+            },
+            "chocolatuc": {
+                "title": "CHOCOLATUC",
+                "description": "Online catalog for a baking supplies store, with almost 500 products. Customers put together an order and confirm it on WhatsApp."
+            },
+            "barberia": {
+                "title": "La Barbería",
+                "description": "Barbershop customers book appointments, buy from the store and redeem the points they earn."
+            },
+            "meras": {
+                "title": "Mera's",
+                "description": "Clothing store where customers can design their own garment with a 2D customizer."
+            },
+            "avanzar": {
+                "title": "Avanzar Group",
+                "description": "The company's corporate website."
+            },
+            "mgStore": {
+                "title": "MG Store",
+                "description": "Online store built without frameworks."
+            },
+            "cotizaya": {
+                "title": "CotizaYa",
+                "description": "Calculator that converts amounts using Argentina's dollar exchange rates."
+            }
+        }
+    },
+    "experience": {
+        "title": "Experience",
+        "description": "Company work, my own clients and teaching.",
+        "jobs": {
+            "freelance": {
+                "period": "Aug 2023 – Present",
+                "title": "Freelance developer",
+                "description": "Custom websites and systems for a jeweler, a baking supplies store, a logistics company, a barbershop and a butcher shop. The butcher shop's system tracks stock, quotes, profits and balances."
+            },
+            "teaching": {
+                "period": "Mar 2025 – Present",
+                "title": "Private tutor",
+                "description": "I teach math and programming, adapting each class to the student, including students on the autism spectrum."
+            },
+            "avanzar": {
+                "period": "Jun 2025 – Oct 2025",
+                "title": "Web developer, Avanzar Group",
+                "description": "I built web modules for internal management, with React interfaces and statistical tools to support decision-making."
+            }
+        }
+    },
+    "services": {
+        "title": "Does your business need a system?",
+        "description": "Tell me how you work today and we'll figure out what to solve first.",
+        "button": "Tell me your idea",
+        "items": {
+            "stock": {
+                "title": "Inventory and sales",
+                "description": "Products, quotes, profits and balances in one place."
+            },
+            "bookings": {
+                "title": "Bookings and customers",
+                "description": "Online appointments and points for returning customers."
+            },
+            "stores": {
+                "title": "Stores and websites",
+                "description": "A place to show your products and sell them."
+            }
+        }
+    },
+    "about": {
+        "title": "About me",
+        "studies": "I studied programming at UTN, Argentina's National Technological University, in Tucumán. Since 2023 I've been building systems for companies and small businesses.",
+        "teaching": "I also teach programming. Explaining a topic to very different people taught me to listen first and speak clearly, and I work the same way with clients and teams."
     },
     "skills": {
-        "title": "Skills",
-        "description": "These are some of my technical skills.",
-        "title2": "Technical Skills",
-        "title3": "Soft Skills",
-        "category": [
-            {
-                "title": "Languages"
-            },
-            {
-                "title": "Frontend"
-            },
-            {
-                "title": "Backend"
-            },
-            {
-                "title": "Databases"
-            },
-            {
-                "title": "Libraries"
-            },
-            {
-                "title": "Tools & Others"
-            }
-        ]
+        "title": "Tools",
+        "groups": {
+            "languages": "Languages",
+            "frontend": "Frontend",
+            "backend": "Backend",
+            "data": "Data and versioning"
+        }
     },
-    "certificates": {
-        "title": "Certificates",
-        "description": "Here you can see some of my certificates."
+    "education": {
+        "title": "Education",
+        "certificateAlt": "CoderHouse certificate for {{title}}",
+        "enlarge": "Enlarge the {{title}} certificate",
+        "close": "Close",
+        "items": {
+            "utn": {
+                "title": "University Technical Degree in Programming",
+                "place": "UTN, Tucumán Regional Faculty",
+                "period": "2023 – 2025"
+            },
+            "react": {
+                "title": "React JS",
+                "place": "CoderHouse",
+                "period": "2025"
+            },
+            "javascript": {
+                "title": "JavaScript",
+                "place": "CoderHouse",
+                "period": "2025"
+            },
+            "csharp": {
+                "title": "C#",
+                "place": "Udemy",
+                "period": "2025"
+            }
+        }
     },
     "contact": {
-        "title": "Contact",
-        "description": "Here you can contact me."
-    },
-    "footer": {
-        "title": "Realized by Sergio Martín García",
-        "description": "Built with React, Tailwind & Motion."
+        "title": "Let's talk",
+        "description": "Whether it's a role on your team or a system for your business, write to me.",
+        "email": "Email",
+        "phone": "Phone",
+        "location": "Location",
+        "locationValue": "San Miguel de Tucumán, Argentina. I also work remotely.",
+        "name": "Name",
+        "message": "Message",
+        "send": "Send message",
+        "sending": "Sending…",
+        "success": "Done, I got your message. I'll reply by email.",
+        "error": "Your message couldn't be sent. Try again or write to me at {{email}}."
     }
 }

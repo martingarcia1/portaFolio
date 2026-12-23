@@ -1,3 +1,4 @@
 @import "tailwindcss";
+@import "@fontsource-variable/figtree";
 @import "./styles/theme.css";
 @import "./styles/portfolio.css";

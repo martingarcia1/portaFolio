@@ -1,73 +1,16 @@
-import { motion } from 'motion/react';
-import { Code2, Rocket, Users } from 'lucide-react';
-import profileImage from '../../assets/WhatsApp Image 2025-07-02 at 14.46.00.jpeg';
 import { useTranslation } from 'react-i18next';
 
 const About = () => {
     const { t } = useTranslation();
-    const features = [
-        {
-            icon: <Code2 size={24} />,
-            title: t('about.features.0.title'),
-            desc: t('about.features.0.description')
-        },
-        {
-            icon: <Rocket size={24} />,
-            title: t('about.features.1.title'),
-            desc: t('about.features.1.description')
-        },
-        {
-            icon: <Users size={24} />,
-            title: t('about.features.2.title'),
-            desc: t('about.features.2.description')
-        }
-    ];
 
     return (
-        <section id="about" className="py-20 px-6 bg-[#111927]/50">
-            <div className="container mx-auto max-w-6xl">
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    className="grid md:grid-cols-2 gap-12 items-center"
-                >
-                    {/* Image/Visual */}
-                    <div className="relative group">
-                        <div className="absolute inset-0 bg-blue-500/10 rounded-2xl transform rotate-3 transition-transform group-hover:rotate-6"></div>
-                        <div className="relative bg-[#1e293b] rounded-2xl p-2 border border-white/10 overflow-hidden h-80 flex items-center justify-center">
-                            <img
-                                className="w-full h-full object-cover"
-                                src={profileImage}
-                                alt="Profile"
-                            />
-                        </div>
-                    </div>
-
-                    {/* Text Content */}
-                    <div>
-                        <h2 className="text-3xl font-bold mb-6 text-white text-center md:text-left">
-                            {t('about.title')}
-                        </h2>
-                        <p className="text-gray-300 leading-relaxed mb-8">
-                            {t('about.description')}
-                        </p>
-
-                        <div className="grid gap-4">
-                            {features.map((feature, idx) => (
-                                <div key={idx} className="flex items-center p-4 bg-white/5 rounded-xl border border-white/5 hover:border-blue-500/30 transition-colors">
-                                    <div className="p-3 bg-blue-500/20 text-blue-400 rounded-lg mr-4">
-                                        {feature.icon}
-                                    </div>
-                                    <div>
-                                        <h3 className="font-semibold text-white">{feature.title}</h3>
-                                        <p className="text-sm text-gray-400">{feature.desc}</p>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </motion.div>
+        <section id="about" className="py-15 lg:py-21">
+            <div className="wrap grid gap-5 lg:grid-cols-[1fr_2fr] lg:gap-14">
+                <h2 className="text-3xl leading-tight font-bold tracking-tight sm:text-4xl">{t('about.title')}</h2>
+                <div className="grid max-w-[62ch] gap-5 text-lg leading-relaxed text-soft lg:text-xl lg:leading-relaxed">
+                    <p>{t('about.studies')}</p>
+                    <p>{t('about.teaching')}</p>
+                </div>
             </div>
         </section>
     );
